@@ -1,0 +1,52 @@
+{
+ "champion": "ESP",
+ "awards": [
+  { "id": "golden-ball", "title": "Bola de Ouro", "subtitle": "Melhor jogador", "player": "Rodri", "team": "ESP",
+    "extra": "Prata: Lionel Messi (ARG) · Bronze: Kylian Mbappé (FRA)" },
+  { "id": "golden-boot", "title": "Chuteira de Ouro", "subtitle": "Artilheiro", "player": "Kylian Mbappé", "team": "FRA",
+    "extra": "10 gols e 4 assistências em 8 jogos" },
+  { "id": "golden-glove", "title": "Luva de Ouro", "subtitle": "Melhor goleiro", "player": "Unai Simón", "team": "ESP",
+    "extra": "Recorde de 650 minutos seguidos sem sofrer gol" },
+  { "id": "young-player", "title": "Melhor Jogador Jovem", "subtitle": "Revelação (sub-21)", "player": "Pau Cubarsí", "team": "ESP",
+    "extra": "19 anos" },
+  { "id": "fair-play", "title": "Troféu Fair Play", "subtitle": "Seleção mais disciplinada", "team": "NED" }
+ ],
+ "assists": [
+  { "player": "Michael Olise", "team": "FRA", "assists": 7 },
+  { "player": "Martin Ødegaard", "team": "NOR", "assists": 4 },
+  { "player": "Kylian Mbappé", "team": "FRA", "assists": 4 },
+  { "player": "Brahim Díaz", "team": "MAR", "assists": 4 },
+  { "player": "Bruno Guimarães", "team": "BRA", "assists": 4 },
+  { "player": "Lionel Messi", "team": "ARG", "assists": 4 }
+ ],
+ "bestXI": {
+  "formation": "4-3-3",
+  "note": "Seleção oficial do torneio divulgada pela FIFA (escolhida por voto popular).",
+  "lines": [
+   [{ "player": "Kylian Mbappé", "team": "FRA" }, { "player": "Erling Haaland", "team": "NOR" }, { "player": "Lionel Messi", "team": "ARG" }],
+   [{ "player": "Jude Bellingham", "team": "ENG" }, { "player": "Rodri", "team": "ESP" }, { "player": "Michael Olise", "team": "FRA" }],
+   [{ "player": "Marc Cucurella", "team": "ESP" }, { "player": "Lisandro Martínez", "team": "ARG" }, { "player": "Dayot Upamecano", "team": "FRA" }, { "player": "Pedro Porro", "team": "ESP" }],
+   [{ "player": "Vozinha", "team": "CPV" }]
+  ]
+ },
+ "facts": [
+  "Primeira Copa com 48 seleções, 3 países-sede e 104 jogos em 39 dias (11/06 a 19/07).",
+  "Espanha conquistou o bicampeonato (2010 e 2026) vencendo a Argentina por 1×0 na prorrogação, gol de Ferran Torres aos 106'.",
+  "Emiliano Martínez fez 11 defesas na final — o maior número já registrado numa final de Copa.",
+  "308 gols: a Copa com mais gols da história (média de 2,96 por jogo). Só a fase de grupos teve 215.",
+  "Kylian Mbappé chegou a 22 gols em Copas e virou o maior artilheiro da história do torneio; foi o primeiro a marcar 10 gols numa edição desde Gerd Müller, em 1970.",
+  "Michael Olise bateu o recorde de assistências numa única Copa: 7.",
+  "A Espanha sofreu apenas 1 gol em 7 jogos e terminou com 7 jogos sem sofrer gol.",
+  "Inglaterra 6×4 França foi a disputa de 3º lugar com mais gols da história — e o melhor resultado inglês desde o título de 1966.",
+  "Jude Bellingham foi o primeiro inglês a marcar 7 gols numa mesma Copa.",
+  "Cabo Verde, estreante, foi a única das quatro seleções debutantes a passar invicta pela fase de grupos.",
+  "Público recorde: cerca de 6,8 milhões de torcedores nos estádios."
+ ],
+ "sources": [
+  { "label": "openfootball/worldcup.json (resultados e gols)", "url": "https://github.com/openfootball/worldcup.json" },
+  { "label": "NBC Sports — prêmios da Copa 2026", "url": "https://www.nbcsports.com/soccer/news/2026-world-cup-award-winners-golden-boot-golden-ball-best-young-player-golden-glove" },
+  { "label": "Al Jazeera — estatísticas finais", "url": "https://www.aljazeera.com/sports/2026/7/21/who-scored-the-most-goals-kept-clean-sheets-made-assists-fifa-world-cup-yellow-cards-saves" },
+  { "label": "beIN Sports — seleção oficial do torneio", "url": "https://www.beinsports.com/en-us/soccer/articles/fifa-world-cup-2026-best-xi-which-players-made-the-official-dream-team-2026-07-22" },
+  { "label": "FIFA — Espanha campeã", "url": "https://inside.fifa.com/en/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey" }
+ ]
+}

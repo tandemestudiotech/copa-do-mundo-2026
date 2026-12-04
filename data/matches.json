@@ -1,0 +1,3998 @@
+[
+ {
+  "num": 1,
+  "stage": "group",
+  "group": "A",
+  "date": "2026-06-11",
+  "time": "16:00",
+  "stadium": "azteca",
+  "home": "MEX",
+  "away": "RSA",
+  "score": {
+   "ft": [
+    2,
+    0
+   ],
+   "ht": [
+    1,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Julián Quiñones",
+    "minute": "9"
+   },
+   {
+    "side": "home",
+    "player": "Raúl Jiménez",
+    "minute": "67"
+   }
+  ],
+  "round": 1
+ },
+ {
+  "num": 2,
+  "stage": "group",
+  "group": "A",
+  "date": "2026-06-11",
+  "time": "23:00",
+  "stadium": "akron",
+  "home": "KOR",
+  "away": "CZE",
+  "score": {
+   "ft": [
+    2,
+    1
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Ladislav Krejcí",
+    "minute": "59"
+   },
+   {
+    "side": "home",
+    "player": "Hwang In-Beom",
+    "minute": "67"
+   },
+   {
+    "side": "home",
+    "player": "Oh Hyeon-Gyu",
+    "minute": "80"
+   }
+  ],
+  "cazeTv": true,
+  "round": 1
+ },
+ {
+  "num": 3,
+  "stage": "group",
+  "group": "B",
+  "date": "2026-06-12",
+  "time": "16:00",
+  "stadium": "bmo-field",
+  "home": "CAN",
+  "away": "BIH",
+  "score": {
+   "ft": [
+    1,
+    1
+   ],
+   "ht": [
+    0,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Jovo Lukić",
+    "minute": "21"
+   },
+   {
+    "side": "home",
+    "player": "Cyle Larin",
+    "minute": "78"
+   }
+  ],
+  "cazeTv": true,
+  "round": 1
+ },
+ {
+  "num": 4,
+  "stage": "group",
+  "group": "D",
+  "date": "2026-06-12",
+  "time": "22:00",
+  "stadium": "sofi",
+  "home": "USA",
+  "away": "PAR",
+  "score": {
+   "ft": [
+    4,
+    1
+   ],
+   "ht": [
+    3,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Damian Bobadilla",
+    "minute": "7",
+    "og": true
+   },
+   {
+    "side": "home",
+    "player": "Folarin Balogun",
+    "minute": "31"
+   },
+   {
+    "side": "home",
+    "player": "Folarin Balogun",
+    "minute": "45+5"
+   },
+   {
+    "side": "away",
+    "player": "Mauricio",
+    "minute": "73"
+   },
+   {
+    "side": "home",
+    "player": "Giovanni Reyna",
+    "minute": "90+8"
+   }
+  ],
+  "round": 1
+ },
+ {
+  "num": 5,
+  "stage": "group",
+  "group": "B",
+  "date": "2026-06-13",
+  "time": "16:00",
+  "stadium": "levis",
+  "home": "QAT",
+  "away": "SUI",
+  "score": {
+   "ft": [
+    1,
+    1
+   ],
+   "ht": [
+    0,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Breel Embolo",
+    "minute": "17",
+    "pen": true
+   },
+   {
+    "side": "home",
+    "player": "Miro Muheim",
+    "minute": "90+4",
+    "og": true
+   }
+  ],
+  "cazeTv": true,
+  "round": 1
+ },
+ {
+  "num": 6,
+  "stage": "group",
+  "group": "C",
+  "date": "2026-06-13",
+  "time": "19:00",
+  "stadium": "metlife",
+  "home": "BRA",
+  "away": "MAR",
+  "score": {
+   "ft": [
+    1,
+    1
+   ],
+   "ht": [
+    1,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Ismael Saibari",
+    "minute": "21"
+   },
+   {
+    "side": "home",
+    "player": "Vinícius Júnior",
+    "minute": "32"
+   }
+  ],
+  "round": 1
+ },
+ {
+  "num": 7,
+  "stage": "group",
+  "group": "C",
+  "date": "2026-06-13",
+  "time": "22:00",
+  "stadium": "gillette",
+  "home": "HAI",
+  "away": "SCO",
+  "score": {
+   "ft": [
+    0,
+    1
+   ],
+   "ht": [
+    0,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "John McGinn",
+    "minute": "28"
+   }
+  ],
+  "cazeTv": true,
+  "round": 1
+ },
+ {
+  "num": 8,
+  "stage": "group",
+  "group": "D",
+  "date": "2026-06-14",
+  "time": "01:00",
+  "stadium": "bc-place",
+  "home": "AUS",
+  "away": "TUR",
+  "score": {
+   "ft": [
+    2,
+    0
+   ],
+   "ht": [
+    1,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Nestory Irankunda",
+    "minute": "27"
+   },
+   {
+    "side": "home",
+    "player": "Connor Metcalfe",
+    "minute": "75"
+   }
+  ],
+  "round": 1
+ },
+ {
+  "num": 9,
+  "stage": "group",
+  "group": "E",
+  "date": "2026-06-14",
+  "time": "14:00",
+  "stadium": "nrg",
+  "home": "GER",
+  "away": "CUW",
+  "score": {
+   "ft": [
+    7,
+    1
+   ],
+   "ht": [
+    3,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Felix Nmecha",
+    "minute": "6"
+   },
+   {
+    "side": "away",
+    "player": "Livano Comenencia",
+    "minute": "21"
+   },
+   {
+    "side": "home",
+    "player": "Nico Schlotterbeck",
+    "minute": "38"
+   },
+   {
+    "side": "home",
+    "player": "Kai Havertz",
+    "minute": "45+5",
+    "pen": true
+   },
+   {
+    "side": "home",
+    "player": "Jamal Musiala",
+    "minute": "47"
+   },
+   {
+    "side": "home",
+    "player": "Nathaniel Brown",
+    "minute": "68"
+   },
+   {
+    "side": "home",
+    "player": "Deniz Undav",
+    "minute": "78"
+   },
+   {
+    "side": "home",
+    "player": "Kai Havertz",
+    "minute": "88"
+   }
+  ],
+  "cazeTv": true,
+  "round": 1
+ },
+ {
+  "num": 10,
+  "stage": "group",
+  "group": "F",
+  "date": "2026-06-14",
+  "time": "17:00",
+  "stadium": "att",
+  "home": "NED",
+  "away": "JPN",
+  "score": {
+   "ft": [
+    2,
+    2
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Virgil van Dijk",
+    "minute": "51"
+   },
+   {
+    "side": "away",
+    "player": "Keito Nakamura",
+    "minute": "57"
+   },
+   {
+    "side": "home",
+    "player": "Crysencio Summerville",
+    "minute": "64"
+   },
+   {
+    "side": "away",
+    "player": "Daichi Kamada",
+    "minute": "88"
+   }
+  ],
+  "round": 1
+ },
+ {
+  "num": 11,
+  "stage": "group",
+  "group": "E",
+  "date": "2026-06-14",
+  "time": "20:00",
+  "stadium": "lincoln-financial",
+  "home": "CIV",
+  "away": "ECU",
+  "score": {
+   "ft": [
+    1,
+    0
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Amad Diallo",
+    "minute": "90"
+   }
+  ],
+  "round": 1
+ },
+ {
+  "num": 12,
+  "stage": "group",
+  "group": "F",
+  "date": "2026-06-14",
+  "time": "23:00",
+  "stadium": "bbva",
+  "home": "SWE",
+  "away": "TUN",
+  "score": {
+   "ft": [
+    5,
+    1
+   ],
+   "ht": [
+    2,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Yasin Ayari",
+    "minute": "7"
+   },
+   {
+    "side": "home",
+    "player": "Alexander Isak",
+    "minute": "30"
+   },
+   {
+    "side": "away",
+    "player": "Omar Rekik",
+    "minute": "43"
+   },
+   {
+    "side": "home",
+    "player": "Viktor Gyökeres",
+    "minute": "59"
+   },
+   {
+    "side": "home",
+    "player": "Mattias Svanberg",
+    "minute": "84"
+   },
+   {
+    "side": "home",
+    "player": "Yasin Ayari",
+    "minute": "90+6"
+   }
+  ],
+  "round": 1
+ },
+ {
+  "num": 13,
+  "stage": "group",
+  "group": "H",
+  "date": "2026-06-15",
+  "time": "13:00",
+  "stadium": "mercedes-benz",
+  "home": "ESP",
+  "away": "CPV",
+  "score": {
+   "ft": [
+    0,
+    0
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [],
+  "cazeTv": true,
+  "round": 1
+ },
+ {
+  "num": 14,
+  "stage": "group",
+  "group": "G",
+  "date": "2026-06-15",
+  "time": "16:00",
+  "stadium": "lumen",
+  "home": "BEL",
+  "away": "EGY",
+  "score": {
+   "ft": [
+    1,
+    1
+   ],
+   "ht": [
+    0,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Emam Ashour",
+    "minute": "19"
+   },
+   {
+    "side": "home",
+    "player": "Mohamed Hany",
+    "minute": "66",
+    "og": true
+   }
+  ],
+  "round": 1
+ },
+ {
+  "num": 15,
+  "stage": "group",
+  "group": "H",
+  "date": "2026-06-15",
+  "time": "19:00",
+  "stadium": "hard-rock",
+  "home": "KSA",
+  "away": "URU",
+  "score": {
+   "ft": [
+    1,
+    1
+   ],
+   "ht": [
+    1,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Abdulelah Al-Amri",
+    "minute": "41"
+   },
+   {
+    "side": "away",
+    "player": "Maxi Araújo",
+    "minute": "80"
+   }
+  ],
+  "round": 1
+ },
+ {
+  "num": 16,
+  "stage": "group",
+  "group": "G",
+  "date": "2026-06-15",
+  "time": "22:00",
+  "stadium": "sofi",
+  "home": "IRN",
+  "away": "NZL",
+  "score": {
+   "ft": [
+    2,
+    2
+   ],
+   "ht": [
+    1,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Elijah Just",
+    "minute": "7"
+   },
+   {
+    "side": "home",
+    "player": "Ramin Rezaeian",
+    "minute": "32"
+   },
+   {
+    "side": "away",
+    "player": "Elijah Just",
+    "minute": "54"
+   },
+   {
+    "side": "home",
+    "player": "Mohammad Mohebbi",
+    "minute": "64"
+   }
+  ],
+  "cazeTv": true,
+  "round": 1
+ },
+ {
+  "num": 17,
+  "stage": "group",
+  "group": "I",
+  "date": "2026-06-16",
+  "time": "16:00",
+  "stadium": "metlife",
+  "home": "FRA",
+  "away": "SEN",
+  "score": {
+   "ft": [
+    3,
+    1
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Kylian Mbappé",
+    "minute": "66"
+   },
+   {
+    "side": "home",
+    "player": "Bradley Barcola",
+    "minute": "82"
+   },
+   {
+    "side": "home",
+    "player": "Kylian Mbappé",
+    "minute": "90+6"
+   },
+   {
+    "side": "away",
+    "player": "Ibrahim Mbaye",
+    "minute": "90+5"
+   }
+  ],
+  "round": 1
+ },
+ {
+  "num": 18,
+  "stage": "group",
+  "group": "I",
+  "date": "2026-06-16",
+  "time": "19:00",
+  "stadium": "gillette",
+  "home": "IRQ",
+  "away": "NOR",
+  "score": {
+   "ft": [
+    1,
+    4
+   ],
+   "ht": [
+    1,
+    2
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Erling Haaland",
+    "minute": "29"
+   },
+   {
+    "side": "home",
+    "player": "Aymen Hussein",
+    "minute": "39"
+   },
+   {
+    "side": "away",
+    "player": "Erling Haaland",
+    "minute": "43"
+   },
+   {
+    "side": "away",
+    "player": "Leo Østigard",
+    "minute": "76"
+   },
+   {
+    "side": "away",
+    "player": "Aymen Hussein",
+    "minute": "90+6",
+    "og": true
+   }
+  ],
+  "cazeTv": true,
+  "round": 1
+ },
+ {
+  "num": 19,
+  "stage": "group",
+  "group": "J",
+  "date": "2026-06-16",
+  "time": "22:00",
+  "stadium": "arrowhead",
+  "home": "ARG",
+  "away": "ALG",
+  "score": {
+   "ft": [
+    3,
+    0
+   ],
+   "ht": [
+    1,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Lionel Messi",
+    "minute": "17"
+   },
+   {
+    "side": "home",
+    "player": "Lionel Messi",
+    "minute": "60"
+   },
+   {
+    "side": "home",
+    "player": "Lionel Messi",
+    "minute": "76"
+   }
+  ],
+  "cazeTv": true,
+  "round": 1
+ },
+ {
+  "num": 20,
+  "stage": "group",
+  "group": "J",
+  "date": "2026-06-17",
+  "time": "01:00",
+  "stadium": "levis",
+  "home": "AUT",
+  "away": "JOR",
+  "score": {
+   "ft": [
+    3,
+    1
+   ],
+   "ht": [
+    1,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Romano Schmid",
+    "minute": "21"
+   },
+   {
+    "side": "away",
+    "player": "Ali Olwan",
+    "minute": "50"
+   },
+   {
+    "side": "home",
+    "player": "Yazan Al-Arab",
+    "minute": "76",
+    "og": true
+   },
+   {
+    "side": "home",
+    "player": "Marko Arnautovic",
+    "minute": "90+12",
+    "pen": true
+   }
+  ],
+  "round": 1
+ },
+ {
+  "num": 21,
+  "stage": "group",
+  "group": "K",
+  "date": "2026-06-17",
+  "time": "14:00",
+  "stadium": "nrg",
+  "home": "POR",
+  "away": "COD",
+  "score": {
+   "ft": [
+    1,
+    1
+   ],
+   "ht": [
+    1,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "João Neves",
+    "minute": "6"
+   },
+   {
+    "side": "away",
+    "player": "Yoane Wissa",
+    "minute": "45+5"
+   }
+  ],
+  "cazeTv": true,
+  "round": 1
+ },
+ {
+  "num": 22,
+  "stage": "group",
+  "group": "L",
+  "date": "2026-06-17",
+  "time": "17:00",
+  "stadium": "att",
+  "home": "ENG",
+  "away": "CRO",
+  "score": {
+   "ft": [
+    4,
+    2
+   ],
+   "ht": [
+    2,
+    2
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Harry Kane",
+    "minute": "12",
+    "pen": true
+   },
+   {
+    "side": "away",
+    "player": "Martin Baturina",
+    "minute": "36"
+   },
+   {
+    "side": "home",
+    "player": "Harry Kane",
+    "minute": "42"
+   },
+   {
+    "side": "away",
+    "player": "Petar Musa",
+    "minute": "45+5"
+   },
+   {
+    "side": "home",
+    "player": "Jude Bellingham",
+    "minute": "47"
+   },
+   {
+    "side": "home",
+    "player": "Marcus Rashford",
+    "minute": "85"
+   }
+  ],
+  "round": 1
+ },
+ {
+  "num": 23,
+  "stage": "group",
+  "group": "L",
+  "date": "2026-06-17",
+  "time": "20:00",
+  "stadium": "bmo-field",
+  "home": "GHA",
+  "away": "PAN",
+  "score": {
+   "ft": [
+    1,
+    0
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Caleb Yirenkyi",
+    "minute": "90+5"
+   }
+  ],
+  "cazeTv": true,
+  "round": 1
+ },
+ {
+  "num": 24,
+  "stage": "group",
+  "group": "K",
+  "date": "2026-06-17",
+  "time": "23:00",
+  "stadium": "azteca",
+  "home": "UZB",
+  "away": "COL",
+  "score": {
+   "ft": [
+    1,
+    3
+   ],
+   "ht": [
+    0,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Daniel Muñoz",
+    "minute": "40"
+   },
+   {
+    "side": "home",
+    "player": "Abbosbek Fayzullaev",
+    "minute": "60"
+   },
+   {
+    "side": "away",
+    "player": "Luis Díaz",
+    "minute": "65"
+   },
+   {
+    "side": "away",
+    "player": "Jáminton Campaz",
+    "minute": "90+9"
+   }
+  ],
+  "round": 1
+ },
+ {
+  "num": 25,
+  "stage": "group",
+  "group": "A",
+  "date": "2026-06-18",
+  "time": "13:00",
+  "stadium": "mercedes-benz",
+  "home": "CZE",
+  "away": "RSA",
+  "score": {
+   "ft": [
+    1,
+    1
+   ],
+   "ht": [
+    1,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Michal Sadílek",
+    "minute": "6"
+   },
+   {
+    "side": "away",
+    "player": "Teboho Mokoena",
+    "minute": "83",
+    "pen": true
+   }
+  ],
+  "cazeTv": true,
+  "round": 2
+ },
+ {
+  "num": 26,
+  "stage": "group",
+  "group": "B",
+  "date": "2026-06-18",
+  "time": "16:00",
+  "stadium": "sofi",
+  "home": "SUI",
+  "away": "BIH",
+  "score": {
+   "ft": [
+    4,
+    1
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Johan Manzambi",
+    "minute": "74"
+   },
+   {
+    "side": "home",
+    "player": "Rubén Vargas",
+    "minute": "84"
+   },
+   {
+    "side": "home",
+    "player": "Johan Manzambi",
+    "minute": "90"
+   },
+   {
+    "side": "home",
+    "player": "Granit Xhaka",
+    "minute": "90+7",
+    "pen": true
+   },
+   {
+    "side": "away",
+    "player": "Ermin Mahmic",
+    "minute": "90+3"
+   }
+  ],
+  "round": 2
+ },
+ {
+  "num": 27,
+  "stage": "group",
+  "group": "B",
+  "date": "2026-06-18",
+  "time": "19:00",
+  "stadium": "bc-place",
+  "home": "CAN",
+  "away": "QAT",
+  "score": {
+   "ft": [
+    6,
+    0
+   ],
+   "ht": [
+    3,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Cyle Larin",
+    "minute": "16"
+   },
+   {
+    "side": "home",
+    "player": "Jonathan David",
+    "minute": "29"
+   },
+   {
+    "side": "home",
+    "player": "Jonathan David",
+    "minute": "45+3"
+   },
+   {
+    "side": "home",
+    "player": "Nathan Saliba",
+    "minute": "64"
+   },
+   {
+    "side": "home",
+    "player": "Mohamed Manai",
+    "minute": "75",
+    "og": true
+   },
+   {
+    "side": "home",
+    "player": "Jonathan David",
+    "minute": "90+2"
+   }
+  ],
+  "cazeTv": true,
+  "round": 2
+ },
+ {
+  "num": 28,
+  "stage": "group",
+  "group": "A",
+  "date": "2026-06-18",
+  "time": "22:00",
+  "stadium": "akron",
+  "home": "MEX",
+  "away": "KOR",
+  "score": {
+   "ft": [
+    1,
+    0
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Luis Romo",
+    "minute": "50"
+   }
+  ],
+  "round": 2
+ },
+ {
+  "num": 29,
+  "stage": "group",
+  "group": "D",
+  "date": "2026-06-19",
+  "time": "16:00",
+  "stadium": "lumen",
+  "home": "USA",
+  "away": "AUS",
+  "score": {
+   "ft": [
+    2,
+    0
+   ],
+   "ht": [
+    2,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Cameron Burgess",
+    "minute": "11",
+    "og": true
+   },
+   {
+    "side": "home",
+    "player": "Alex Freeman",
+    "minute": "43"
+   }
+  ],
+  "cazeTv": true,
+  "round": 2
+ },
+ {
+  "num": 30,
+  "stage": "group",
+  "group": "C",
+  "date": "2026-06-19",
+  "time": "19:00",
+  "stadium": "gillette",
+  "home": "SCO",
+  "away": "MAR",
+  "score": {
+   "ft": [
+    0,
+    1
+   ],
+   "ht": [
+    0,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Ismael Saibari",
+    "minute": "2"
+   }
+  ],
+  "cazeTv": true,
+  "round": 2
+ },
+ {
+  "num": 31,
+  "stage": "group",
+  "group": "C",
+  "date": "2026-06-19",
+  "time": "21:30",
+  "stadium": "lincoln-financial",
+  "home": "BRA",
+  "away": "HAI",
+  "score": {
+   "ft": [
+    3,
+    0
+   ],
+   "ht": [
+    3,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Matheus Cunha",
+    "minute": "23"
+   },
+   {
+    "side": "home",
+    "player": "Matheus Cunha",
+    "minute": "36"
+   },
+   {
+    "side": "home",
+    "player": "Vinícius Júnior",
+    "minute": "45+3"
+   }
+  ],
+  "round": 2
+ },
+ {
+  "num": 32,
+  "stage": "group",
+  "group": "D",
+  "date": "2026-06-20",
+  "time": "00:00",
+  "stadium": "levis",
+  "home": "TUR",
+  "away": "PAR",
+  "score": {
+   "ft": [
+    0,
+    1
+   ],
+   "ht": [
+    0,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Matías Galarza",
+    "minute": "2"
+   }
+  ],
+  "round": 2
+ },
+ {
+  "num": 33,
+  "stage": "group",
+  "group": "F",
+  "date": "2026-06-20",
+  "time": "14:00",
+  "stadium": "nrg",
+  "home": "NED",
+  "away": "SWE",
+  "score": {
+   "ft": [
+    5,
+    1
+   ],
+   "ht": [
+    2,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Brian Brobbey",
+    "minute": "5"
+   },
+   {
+    "side": "home",
+    "player": "Brian Brobbey",
+    "minute": "17"
+   },
+   {
+    "side": "home",
+    "player": "Cody Gakpo",
+    "minute": "47"
+   },
+   {
+    "side": "home",
+    "player": "Cody Gakpo",
+    "minute": "54"
+   },
+   {
+    "side": "away",
+    "player": "Anthony Elanga",
+    "minute": "59"
+   },
+   {
+    "side": "home",
+    "player": "Crysencio Summerville",
+    "minute": "89"
+   }
+  ],
+  "cazeTv": true,
+  "round": 2
+ },
+ {
+  "num": 34,
+  "stage": "group",
+  "group": "E",
+  "date": "2026-06-20",
+  "time": "17:00",
+  "stadium": "bmo-field",
+  "home": "GER",
+  "away": "CIV",
+  "score": {
+   "ft": [
+    2,
+    1
+   ],
+   "ht": [
+    0,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Franck Kessié",
+    "minute": "30"
+   },
+   {
+    "side": "home",
+    "player": "Deniz Undav",
+    "minute": "68"
+   },
+   {
+    "side": "home",
+    "player": "Deniz Undav",
+    "minute": "90+4"
+   }
+  ],
+  "round": 2
+ },
+ {
+  "num": 35,
+  "stage": "group",
+  "group": "E",
+  "date": "2026-06-20",
+  "time": "21:00",
+  "stadium": "arrowhead",
+  "home": "ECU",
+  "away": "CUW",
+  "score": {
+   "ft": [
+    0,
+    0
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [],
+  "cazeTv": true,
+  "round": 2
+ },
+ {
+  "num": 36,
+  "stage": "group",
+  "group": "F",
+  "date": "2026-06-21",
+  "time": "01:00",
+  "stadium": "bbva",
+  "home": "TUN",
+  "away": "JPN",
+  "score": {
+   "ft": [
+    0,
+    4
+   ],
+   "ht": [
+    0,
+    2
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Daichi Kamada",
+    "minute": "4"
+   },
+   {
+    "side": "away",
+    "player": "Ayase Ueda",
+    "minute": "31"
+   },
+   {
+    "side": "away",
+    "player": "Junya Ito",
+    "minute": "69"
+   },
+   {
+    "side": "away",
+    "player": "Ayase Ueda",
+    "minute": "83"
+   }
+  ],
+  "round": 2
+ },
+ {
+  "num": 37,
+  "stage": "group",
+  "group": "H",
+  "date": "2026-06-21",
+  "time": "13:00",
+  "stadium": "mercedes-benz",
+  "home": "ESP",
+  "away": "KSA",
+  "score": {
+   "ft": [
+    4,
+    0
+   ],
+   "ht": [
+    3,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Lamine Yamal",
+    "minute": "10"
+   },
+   {
+    "side": "home",
+    "player": "Mikel Oyarzabal",
+    "minute": "21"
+   },
+   {
+    "side": "home",
+    "player": "Mikel Oyarzabal",
+    "minute": "24"
+   },
+   {
+    "side": "home",
+    "player": "Hassan Al-Tambakti",
+    "minute": "49",
+    "og": true
+   }
+  ],
+  "cazeTv": true,
+  "round": 2
+ },
+ {
+  "num": 38,
+  "stage": "group",
+  "group": "G",
+  "date": "2026-06-21",
+  "time": "16:00",
+  "stadium": "sofi",
+  "home": "BEL",
+  "away": "IRN",
+  "score": {
+   "ft": [
+    0,
+    0
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [],
+  "cazeTv": true,
+  "round": 2
+ },
+ {
+  "num": 39,
+  "stage": "group",
+  "group": "H",
+  "date": "2026-06-21",
+  "time": "19:00",
+  "stadium": "hard-rock",
+  "home": "URU",
+  "away": "CPV",
+  "score": {
+   "ft": [
+    2,
+    2
+   ],
+   "ht": [
+    2,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Kevin Pina",
+    "minute": "21"
+   },
+   {
+    "side": "home",
+    "player": "Maxi Araújo",
+    "minute": "44"
+   },
+   {
+    "side": "home",
+    "player": "Agustín Cano",
+    "minute": "45+6"
+   },
+   {
+    "side": "away",
+    "player": "Hélio Varela",
+    "minute": "61"
+   }
+  ],
+  "round": 2
+ },
+ {
+  "num": 40,
+  "stage": "group",
+  "group": "G",
+  "date": "2026-06-21",
+  "time": "22:00",
+  "stadium": "bc-place",
+  "home": "NZL",
+  "away": "EGY",
+  "score": {
+   "ft": [
+    1,
+    3
+   ],
+   "ht": [
+    1,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Finn Surman",
+    "minute": "15"
+   },
+   {
+    "side": "away",
+    "player": "Mostafa Zico",
+    "minute": "58"
+   },
+   {
+    "side": "away",
+    "player": "Mohamed Salah",
+    "minute": "67"
+   },
+   {
+    "side": "away",
+    "player": "Trézéguet",
+    "minute": "82"
+   }
+  ],
+  "round": 2
+ },
+ {
+  "num": 41,
+  "stage": "group",
+  "group": "J",
+  "date": "2026-06-22",
+  "time": "14:00",
+  "stadium": "att",
+  "home": "ARG",
+  "away": "AUT",
+  "score": {
+   "ft": [
+    2,
+    0
+   ],
+   "ht": [
+    1,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Lionel Messi",
+    "minute": "38"
+   },
+   {
+    "side": "home",
+    "player": "Lionel Messi",
+    "minute": "90+5"
+   }
+  ],
+  "round": 2
+ },
+ {
+  "num": 42,
+  "stage": "group",
+  "group": "I",
+  "date": "2026-06-22",
+  "time": "18:00",
+  "stadium": "lincoln-financial",
+  "home": "FRA",
+  "away": "IRQ",
+  "score": {
+   "ft": [
+    3,
+    0
+   ],
+   "ht": [
+    1,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Kylian Mbappé",
+    "minute": "14"
+   },
+   {
+    "side": "home",
+    "player": "Kylian Mbappé",
+    "minute": "54"
+   },
+   {
+    "side": "home",
+    "player": "Ousmane Dembélé",
+    "minute": "66"
+   }
+  ],
+  "cazeTv": true,
+  "round": 2
+ },
+ {
+  "num": 43,
+  "stage": "group",
+  "group": "I",
+  "date": "2026-06-22",
+  "time": "21:00",
+  "stadium": "metlife",
+  "home": "NOR",
+  "away": "SEN",
+  "score": {
+   "ft": [
+    3,
+    2
+   ],
+   "ht": [
+    1,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Marcus Holmgren Pedersen",
+    "minute": "43"
+   },
+   {
+    "side": "home",
+    "player": "Erling Haaland",
+    "minute": "48"
+   },
+   {
+    "side": "away",
+    "player": "Ismaïla Sarr",
+    "minute": "53"
+   },
+   {
+    "side": "home",
+    "player": "Erling Haaland",
+    "minute": "58"
+   },
+   {
+    "side": "away",
+    "player": "Ismaïla Sarr",
+    "minute": "90+3"
+   }
+  ],
+  "round": 2
+ },
+ {
+  "num": 44,
+  "stage": "group",
+  "group": "J",
+  "date": "2026-06-23",
+  "time": "00:00",
+  "stadium": "levis",
+  "home": "JOR",
+  "away": "ALG",
+  "score": {
+   "ft": [
+    1,
+    2
+   ],
+   "ht": [
+    1,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Nizar Al-Rashdan",
+    "minute": "36"
+   },
+   {
+    "side": "away",
+    "player": "Nadhir Benbouali",
+    "minute": "69"
+   },
+   {
+    "side": "away",
+    "player": "Amine Gouiri",
+    "minute": "82"
+   }
+  ],
+  "round": 2
+ },
+ {
+  "num": 45,
+  "stage": "group",
+  "group": "K",
+  "date": "2026-06-23",
+  "time": "14:00",
+  "stadium": "nrg",
+  "home": "POR",
+  "away": "UZB",
+  "score": {
+   "ft": [
+    5,
+    0
+   ],
+   "ht": [
+    3,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Cristiano Ronaldo",
+    "minute": "6"
+   },
+   {
+    "side": "home",
+    "player": "Nuno Mendes",
+    "minute": "17"
+   },
+   {
+    "side": "home",
+    "player": "Cristiano Ronaldo",
+    "minute": "39"
+   },
+   {
+    "side": "home",
+    "player": "Abduvohid Nematov",
+    "minute": "60",
+    "og": true
+   },
+   {
+    "side": "home",
+    "player": "Rafael Leão",
+    "minute": "87"
+   }
+  ],
+  "cazeTv": true,
+  "round": 2
+ },
+ {
+  "num": 46,
+  "stage": "group",
+  "group": "L",
+  "date": "2026-06-23",
+  "time": "17:00",
+  "stadium": "gillette",
+  "home": "ENG",
+  "away": "GHA",
+  "score": {
+   "ft": [
+    0,
+    0
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [],
+  "round": 2
+ },
+ {
+  "num": 47,
+  "stage": "group",
+  "group": "L",
+  "date": "2026-06-23",
+  "time": "20:00",
+  "stadium": "bmo-field",
+  "home": "PAN",
+  "away": "CRO",
+  "score": {
+   "ft": [
+    0,
+    1
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Ante Budimir",
+    "minute": "54"
+   }
+  ],
+  "cazeTv": true,
+  "round": 2
+ },
+ {
+  "num": 48,
+  "stage": "group",
+  "group": "K",
+  "date": "2026-06-23",
+  "time": "23:00",
+  "stadium": "akron",
+  "home": "COL",
+  "away": "COD",
+  "score": {
+   "ft": [
+    1,
+    0
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Daniel Muñoz",
+    "minute": "76"
+   }
+  ],
+  "round": 2
+ },
+ {
+  "num": 49,
+  "stage": "group",
+  "group": "B",
+  "date": "2026-06-24",
+  "time": "16:00",
+  "stadium": "bc-place",
+  "home": "SUI",
+  "away": "CAN",
+  "score": {
+   "ft": [
+    2,
+    1
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Rubén Vargas",
+    "minute": "46"
+   },
+   {
+    "side": "home",
+    "player": "Johan Manzambi",
+    "minute": "57"
+   },
+   {
+    "side": "away",
+    "player": "Promise David",
+    "minute": "76"
+   }
+  ],
+  "round": 3
+ },
+ {
+  "num": 50,
+  "stage": "group",
+  "group": "B",
+  "date": "2026-06-24",
+  "time": "16:00",
+  "stadium": "lumen",
+  "home": "BIH",
+  "away": "QAT",
+  "score": {
+   "ft": [
+    3,
+    1
+   ],
+   "ht": [
+    2,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Kerim Alajbegovic",
+    "minute": "29"
+   },
+   {
+    "side": "home",
+    "player": "Mahmoud Abunada",
+    "minute": "34",
+    "og": true
+   },
+   {
+    "side": "away",
+    "player": "Hassan Al-Haydos",
+    "minute": "42"
+   },
+   {
+    "side": "home",
+    "player": "Ermin Mahmic",
+    "minute": "80"
+   }
+  ],
+  "round": 3
+ },
+ {
+  "num": 51,
+  "stage": "group",
+  "group": "C",
+  "date": "2026-06-24",
+  "time": "19:00",
+  "stadium": "hard-rock",
+  "home": "SCO",
+  "away": "BRA",
+  "score": {
+   "ft": [
+    0,
+    3
+   ],
+   "ht": [
+    0,
+    2
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Vinícius Júnior",
+    "minute": "7"
+   },
+   {
+    "side": "away",
+    "player": "Vinícius Júnior",
+    "minute": "45+3"
+   },
+   {
+    "side": "away",
+    "player": "Matheus Cunha",
+    "minute": "60"
+   }
+  ],
+  "round": 3
+ },
+ {
+  "num": 52,
+  "stage": "group",
+  "group": "C",
+  "date": "2026-06-24",
+  "time": "19:00",
+  "stadium": "mercedes-benz",
+  "home": "MAR",
+  "away": "HAI",
+  "score": {
+   "ft": [
+    4,
+    2
+   ],
+   "ht": [
+    2,
+    2
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Yassine Bounou",
+    "minute": "10",
+    "og": true
+   },
+   {
+    "side": "home",
+    "player": "Achraf Hakimi",
+    "minute": "39"
+   },
+   {
+    "side": "away",
+    "player": "Wilson Isidor",
+    "minute": "43"
+   },
+   {
+    "side": "home",
+    "player": "Ismael Saibari",
+    "minute": "45+1"
+   },
+   {
+    "side": "home",
+    "player": "Soufiane Rahimi",
+    "minute": "78"
+   },
+   {
+    "side": "home",
+    "player": "Gessime Yassine",
+    "minute": "89"
+   }
+  ],
+  "round": 3
+ },
+ {
+  "num": 53,
+  "stage": "group",
+  "group": "A",
+  "date": "2026-06-24",
+  "time": "22:00",
+  "stadium": "azteca",
+  "home": "CZE",
+  "away": "MEX",
+  "score": {
+   "ft": [
+    0,
+    3
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Mateo Chávez",
+    "minute": "55"
+   },
+   {
+    "side": "away",
+    "player": "Julián Quiñones",
+    "minute": "61"
+   },
+   {
+    "side": "away",
+    "player": "Álvaro Fidalgo",
+    "minute": "90+4"
+   }
+  ],
+  "round": 3
+ },
+ {
+  "num": 54,
+  "stage": "group",
+  "group": "A",
+  "date": "2026-06-24",
+  "time": "22:00",
+  "stadium": "bbva",
+  "home": "RSA",
+  "away": "KOR",
+  "score": {
+   "ft": [
+    1,
+    0
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Thapelo Maseko",
+    "minute": "63"
+   }
+  ],
+  "round": 3
+ },
+ {
+  "num": 55,
+  "stage": "group",
+  "group": "E",
+  "date": "2026-06-25",
+  "time": "17:00",
+  "stadium": "lincoln-financial",
+  "home": "CUW",
+  "away": "CIV",
+  "score": {
+   "ft": [
+    0,
+    2
+   ],
+   "ht": [
+    0,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Nicolas Pépé",
+    "minute": "7"
+   },
+   {
+    "side": "away",
+    "player": "Nicolas Pépé",
+    "minute": "64"
+   }
+  ],
+  "round": 3
+ },
+ {
+  "num": 56,
+  "stage": "group",
+  "group": "E",
+  "date": "2026-06-25",
+  "time": "17:00",
+  "stadium": "metlife",
+  "home": "ECU",
+  "away": "GER",
+  "score": {
+   "ft": [
+    2,
+    1
+   ],
+   "ht": [
+    1,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Leroy Sané",
+    "minute": "2"
+   },
+   {
+    "side": "home",
+    "player": "Nilson Angulo",
+    "minute": "9"
+   },
+   {
+    "side": "home",
+    "player": "Gonzalo Plata",
+    "minute": "77"
+   }
+  ],
+  "round": 3
+ },
+ {
+  "num": 57,
+  "stage": "group",
+  "group": "F",
+  "date": "2026-06-25",
+  "time": "20:00",
+  "stadium": "att",
+  "home": "JPN",
+  "away": "SWE",
+  "score": {
+   "ft": [
+    1,
+    1
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Daizen Maeda",
+    "minute": "56"
+   },
+   {
+    "side": "away",
+    "player": "Anthony Elanga",
+    "minute": "62"
+   }
+  ],
+  "round": 3
+ },
+ {
+  "num": 58,
+  "stage": "group",
+  "group": "F",
+  "date": "2026-06-25",
+  "time": "20:00",
+  "stadium": "arrowhead",
+  "home": "TUN",
+  "away": "NED",
+  "score": {
+   "ft": [
+    1,
+    3
+   ],
+   "ht": [
+    0,
+    2
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Ellyes Skhiri",
+    "minute": "3",
+    "og": true
+   },
+   {
+    "side": "away",
+    "player": "Brian Brobbey",
+    "minute": "7"
+   },
+   {
+    "side": "home",
+    "player": "Hazem Mastouri",
+    "minute": "54"
+   },
+   {
+    "side": "away",
+    "player": "Jan Paul van Hecke",
+    "minute": "62"
+   }
+  ],
+  "round": 3
+ },
+ {
+  "num": 59,
+  "stage": "group",
+  "group": "D",
+  "date": "2026-06-25",
+  "time": "23:00",
+  "stadium": "sofi",
+  "home": "TUR",
+  "away": "USA",
+  "score": {
+   "ft": [
+    3,
+    2
+   ],
+   "ht": [
+    2,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Auston Trusty",
+    "minute": "3"
+   },
+   {
+    "side": "home",
+    "player": "Arda Güler",
+    "minute": "10"
+   },
+   {
+    "side": "home",
+    "player": "Baris Alper Yilmaz",
+    "minute": "31"
+   },
+   {
+    "side": "away",
+    "player": "Sebastian Berhalter",
+    "minute": "49"
+   },
+   {
+    "side": "home",
+    "player": "Kaan Ayhan",
+    "minute": "90+8"
+   }
+  ],
+  "round": 3
+ },
+ {
+  "num": 60,
+  "stage": "group",
+  "group": "D",
+  "date": "2026-06-25",
+  "time": "23:00",
+  "stadium": "levis",
+  "home": "PAR",
+  "away": "AUS",
+  "score": {
+   "ft": [
+    0,
+    0
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [],
+  "round": 3
+ },
+ {
+  "num": 61,
+  "stage": "group",
+  "group": "I",
+  "date": "2026-06-26",
+  "time": "16:00",
+  "stadium": "gillette",
+  "home": "NOR",
+  "away": "FRA",
+  "score": {
+   "ft": [
+    1,
+    4
+   ],
+   "ht": [
+    1,
+    3
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Ousmane Dembélé",
+    "minute": "7"
+   },
+   {
+    "side": "away",
+    "player": "Ousmane Dembélé",
+    "minute": "20"
+   },
+   {
+    "side": "home",
+    "player": "Thelo Aasgaard",
+    "minute": "21"
+   },
+   {
+    "side": "away",
+    "player": "Ousmane Dembélé",
+    "minute": "32"
+   },
+   {
+    "side": "away",
+    "player": "Désiré Doué",
+    "minute": "90+4"
+   }
+  ],
+  "round": 3
+ },
+ {
+  "num": 62,
+  "stage": "group",
+  "group": "I",
+  "date": "2026-06-26",
+  "time": "16:00",
+  "stadium": "bmo-field",
+  "home": "SEN",
+  "away": "IRQ",
+  "score": {
+   "ft": [
+    5,
+    0
+   ],
+   "ht": [
+    1,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Habib Diarra",
+    "minute": "4"
+   },
+   {
+    "side": "home",
+    "player": "Ismaïla Sarr",
+    "minute": "56"
+   },
+   {
+    "side": "home",
+    "player": "Pape Gueye",
+    "minute": "59"
+   },
+   {
+    "side": "home",
+    "player": "Pape Gueye",
+    "minute": "71"
+   },
+   {
+    "side": "home",
+    "player": "Iliman Ndiaye",
+    "minute": "82"
+   }
+  ],
+  "round": 3
+ },
+ {
+  "num": 63,
+  "stage": "group",
+  "group": "H",
+  "date": "2026-06-26",
+  "time": "21:00",
+  "stadium": "nrg",
+  "home": "CPV",
+  "away": "KSA",
+  "score": {
+   "ft": [
+    0,
+    0
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [],
+  "round": 3
+ },
+ {
+  "num": 64,
+  "stage": "group",
+  "group": "H",
+  "date": "2026-06-26",
+  "time": "21:00",
+  "stadium": "akron",
+  "home": "URU",
+  "away": "ESP",
+  "score": {
+   "ft": [
+    0,
+    1
+   ],
+   "ht": [
+    0,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Álex Baena",
+    "minute": "42"
+   }
+  ],
+  "round": 3
+ },
+ {
+  "num": 65,
+  "stage": "group",
+  "group": "G",
+  "date": "2026-06-27",
+  "time": "00:00",
+  "stadium": "lumen",
+  "home": "EGY",
+  "away": "IRN",
+  "score": {
+   "ft": [
+    1,
+    1
+   ],
+   "ht": [
+    1,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Mahmoud Saber",
+    "minute": "5"
+   },
+   {
+    "side": "away",
+    "player": "Ramin Rezaeian",
+    "minute": "14"
+   }
+  ],
+  "round": 3
+ },
+ {
+  "num": 66,
+  "stage": "group",
+  "group": "G",
+  "date": "2026-06-27",
+  "time": "00:00",
+  "stadium": "bc-place",
+  "home": "NZL",
+  "away": "BEL",
+  "score": {
+   "ft": [
+    1,
+    5
+   ],
+   "ht": [
+    0,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Leandro Trossard",
+    "minute": "28"
+   },
+   {
+    "side": "away",
+    "player": "Leandro Trossard",
+    "minute": "50"
+   },
+   {
+    "side": "away",
+    "player": "Kevin De Bruyne",
+    "minute": "66"
+   },
+   {
+    "side": "home",
+    "player": "Elijah Just",
+    "minute": "84"
+   },
+   {
+    "side": "away",
+    "player": "Romelu Lukaku",
+    "minute": "86"
+   },
+   {
+    "side": "away",
+    "player": "Alexis Saelemaekers",
+    "minute": "90+4"
+   }
+  ],
+  "round": 3
+ },
+ {
+  "num": 67,
+  "stage": "group",
+  "group": "L",
+  "date": "2026-06-27",
+  "time": "18:00",
+  "stadium": "metlife",
+  "home": "PAN",
+  "away": "ENG",
+  "score": {
+   "ft": [
+    0,
+    2
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Jude Bellingham",
+    "minute": "62"
+   },
+   {
+    "side": "away",
+    "player": "Harry Kane",
+    "minute": "67"
+   }
+  ],
+  "round": 3
+ },
+ {
+  "num": 68,
+  "stage": "group",
+  "group": "L",
+  "date": "2026-06-27",
+  "time": "18:00",
+  "stadium": "lincoln-financial",
+  "home": "CRO",
+  "away": "GHA",
+  "score": {
+   "ft": [
+    2,
+    1
+   ],
+   "ht": [
+    1,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Petar Sucic",
+    "minute": "31"
+   },
+   {
+    "side": "away",
+    "player": "Derrick Luckassen",
+    "minute": "73"
+   },
+   {
+    "side": "home",
+    "player": "Nikola Vlasic",
+    "minute": "83"
+   }
+  ],
+  "round": 3
+ },
+ {
+  "num": 69,
+  "stage": "group",
+  "group": "K",
+  "date": "2026-06-27",
+  "time": "20:30",
+  "stadium": "hard-rock",
+  "home": "COL",
+  "away": "POR",
+  "score": {
+   "ft": [
+    0,
+    0
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [],
+  "round": 3
+ },
+ {
+  "num": 70,
+  "stage": "group",
+  "group": "K",
+  "date": "2026-06-27",
+  "time": "20:30",
+  "stadium": "mercedes-benz",
+  "home": "COD",
+  "away": "UZB",
+  "score": {
+   "ft": [
+    3,
+    1
+   ],
+   "ht": [
+    0,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Eldor Shomurodov",
+    "minute": "10"
+   },
+   {
+    "side": "home",
+    "player": "Yoane Wissa",
+    "minute": "68",
+    "pen": true
+   },
+   {
+    "side": "home",
+    "player": "Fiston Mayele",
+    "minute": "78"
+   },
+   {
+    "side": "home",
+    "player": "Yoane Wissa",
+    "minute": "90+1"
+   }
+  ],
+  "round": 3
+ },
+ {
+  "num": 71,
+  "stage": "group",
+  "group": "J",
+  "date": "2026-06-27",
+  "time": "23:00",
+  "stadium": "arrowhead",
+  "home": "ALG",
+  "away": "AUT",
+  "score": {
+   "ft": [
+    3,
+    3
+   ],
+   "ht": [
+    1,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Marko Arnautovic",
+    "minute": "28"
+   },
+   {
+    "side": "home",
+    "player": "Rafik Belghali",
+    "minute": "45"
+   },
+   {
+    "side": "away",
+    "player": "Marcel Sabitzer",
+    "minute": "55"
+   },
+   {
+    "side": "home",
+    "player": "Riyad Mahrez",
+    "minute": "60"
+   },
+   {
+    "side": "home",
+    "player": "Riyad Mahrez",
+    "minute": "90+3"
+   },
+   {
+    "side": "away",
+    "player": "Sasa Kalajdzic",
+    "minute": "90+6"
+   }
+  ],
+  "round": 3
+ },
+ {
+  "num": 72,
+  "stage": "group",
+  "group": "J",
+  "date": "2026-06-27",
+  "time": "23:00",
+  "stadium": "att",
+  "home": "JOR",
+  "away": "ARG",
+  "score": {
+   "ft": [
+    1,
+    3
+   ],
+   "ht": [
+    0,
+    2
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Giovani Lo Celso",
+    "minute": "19"
+   },
+   {
+    "side": "away",
+    "player": "Lautaro Martínez",
+    "minute": "31",
+    "pen": true
+   },
+   {
+    "side": "home",
+    "player": "Mousa Al-Tamari",
+    "minute": "55"
+   },
+   {
+    "side": "away",
+    "player": "Lionel Messi",
+    "minute": "80"
+   }
+  ],
+  "round": 3
+ },
+ {
+  "num": 73,
+  "stage": "r32",
+  "group": null,
+  "date": "2026-06-28",
+  "time": "16:00",
+  "stadium": "sofi",
+  "home": "RSA",
+  "away": "CAN",
+  "score": {
+   "ft": [
+    0,
+    1
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Stephan Eustáquio",
+    "minute": "90+2"
+   }
+  ]
+ },
+ {
+  "num": 74,
+  "stage": "r32",
+  "group": null,
+  "date": "2026-06-29",
+  "time": "17:30",
+  "stadium": "gillette",
+  "home": "GER",
+  "away": "PAR",
+  "score": {
+   "ft": [
+    1,
+    1
+   ],
+   "ht": [
+    0,
+    1
+   ],
+   "et": [
+    1,
+    1
+   ],
+   "pen": [
+    3,
+    4
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Julio Enciso",
+    "minute": "42"
+   },
+   {
+    "side": "home",
+    "player": "Kai Havertz",
+    "minute": "54"
+   }
+  ]
+ },
+ {
+  "num": 75,
+  "stage": "r32",
+  "group": null,
+  "date": "2026-06-29",
+  "time": "22:00",
+  "stadium": "bbva",
+  "home": "NED",
+  "away": "MAR",
+  "score": {
+   "ft": [
+    1,
+    1
+   ],
+   "ht": [
+    0,
+    0
+   ],
+   "et": [
+    1,
+    1
+   ],
+   "pen": [
+    2,
+    3
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Cody Gakpo",
+    "minute": "72"
+   },
+   {
+    "side": "away",
+    "player": "Issa Diop",
+    "minute": "90+1"
+   }
+  ]
+ },
+ {
+  "num": 76,
+  "stage": "r32",
+  "group": null,
+  "date": "2026-06-29",
+  "time": "14:00",
+  "stadium": "nrg",
+  "home": "BRA",
+  "away": "JPN",
+  "score": {
+   "ft": [
+    2,
+    1
+   ],
+   "ht": [
+    0,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Kaishu Sano",
+    "minute": "29"
+   },
+   {
+    "side": "home",
+    "player": "Casemiro",
+    "minute": "56"
+   },
+   {
+    "side": "home",
+    "player": "Gabriel Martinelli",
+    "minute": "90+5"
+   }
+  ]
+ },
+ {
+  "num": 77,
+  "stage": "r32",
+  "group": null,
+  "date": "2026-06-30",
+  "time": "18:00",
+  "stadium": "metlife",
+  "home": "FRA",
+  "away": "SWE",
+  "score": {
+   "ft": [
+    3,
+    0
+   ],
+   "ht": [
+    1,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Kylian Mbappé",
+    "minute": "45"
+   },
+   {
+    "side": "home",
+    "player": "Bradley Barcola",
+    "minute": "53"
+   },
+   {
+    "side": "home",
+    "player": "Kylian Mbappé",
+    "minute": "74"
+   }
+  ]
+ },
+ {
+  "num": 78,
+  "stage": "r32",
+  "group": null,
+  "date": "2026-06-30",
+  "time": "14:00",
+  "stadium": "att",
+  "home": "CIV",
+  "away": "NOR",
+  "score": {
+   "ft": [
+    1,
+    2
+   ],
+   "ht": [
+    0,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Antonio Nusa",
+    "minute": "39"
+   },
+   {
+    "side": "home",
+    "player": "Amad Diallo",
+    "minute": "74"
+   },
+   {
+    "side": "away",
+    "player": "Erling Haaland",
+    "minute": "86"
+   }
+  ]
+ },
+ {
+  "num": 79,
+  "stage": "r32",
+  "group": null,
+  "date": "2026-06-30",
+  "time": "22:00",
+  "stadium": "azteca",
+  "home": "MEX",
+  "away": "ECU",
+  "score": {
+   "ft": [
+    2,
+    0
+   ],
+   "ht": [
+    1,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Julián Quiñones",
+    "minute": "31"
+   },
+   {
+    "side": "home",
+    "player": "Raúl Jiménez",
+    "minute": "45+1"
+   }
+  ]
+ },
+ {
+  "num": 80,
+  "stage": "r32",
+  "group": null,
+  "date": "2026-07-01",
+  "time": "13:00",
+  "stadium": "mercedes-benz",
+  "home": "ENG",
+  "away": "COD",
+  "score": {
+   "ft": [
+    2,
+    1
+   ],
+   "ht": [
+    0,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Brian Cipenga",
+    "minute": "7"
+   },
+   {
+    "side": "home",
+    "player": "Harry Kane",
+    "minute": "75"
+   },
+   {
+    "side": "home",
+    "player": "Harry Kane",
+    "minute": "86"
+   }
+  ]
+ },
+ {
+  "num": 81,
+  "stage": "r32",
+  "group": null,
+  "date": "2026-07-01",
+  "time": "21:00",
+  "stadium": "levis",
+  "home": "USA",
+  "away": "BIH",
+  "score": {
+   "ft": [
+    2,
+    0
+   ],
+   "ht": [
+    1,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Folarin Balogun",
+    "minute": "45"
+   },
+   {
+    "side": "home",
+    "player": "Malik Tillman",
+    "minute": "82"
+   }
+  ]
+ },
+ {
+  "num": 82,
+  "stage": "r32",
+  "group": null,
+  "date": "2026-07-01",
+  "time": "17:00",
+  "stadium": "lumen",
+  "home": "BEL",
+  "away": "SEN",
+  "score": {
+   "ft": [
+    2,
+    2
+   ],
+   "ht": [
+    0,
+    1
+   ],
+   "et": [
+    3,
+    2
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Habib Diarra",
+    "minute": "25"
+   },
+   {
+    "side": "away",
+    "player": "Ismaïla Sarr",
+    "minute": "51"
+   },
+   {
+    "side": "home",
+    "player": "Romelu Lukaku",
+    "minute": "86"
+   },
+   {
+    "side": "home",
+    "player": "Youri Tielemans",
+    "minute": "89"
+   },
+   {
+    "side": "home",
+    "player": "Youri Tielemans",
+    "minute": "120+5",
+    "pen": true
+   }
+  ]
+ },
+ {
+  "num": 83,
+  "stage": "r32",
+  "group": null,
+  "date": "2026-07-02",
+  "time": "20:00",
+  "stadium": "bmo-field",
+  "home": "POR",
+  "away": "CRO",
+  "score": {
+   "ft": [
+    2,
+    1
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Ivan Perisic",
+    "minute": "53"
+   },
+   {
+    "side": "home",
+    "player": "Cristiano Ronaldo",
+    "minute": "68",
+    "pen": true
+   },
+   {
+    "side": "home",
+    "player": "Gonçalo Ramos",
+    "minute": "90+4"
+   }
+  ]
+ },
+ {
+  "num": 84,
+  "stage": "r32",
+  "group": null,
+  "date": "2026-07-02",
+  "time": "16:00",
+  "stadium": "sofi",
+  "home": "ESP",
+  "away": "AUT",
+  "score": {
+   "ft": [
+    3,
+    0
+   ],
+   "ht": [
+    1,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Mikel Oyarzabal",
+    "minute": "36"
+   },
+   {
+    "side": "home",
+    "player": "Pedro Porro",
+    "minute": "66"
+   },
+   {
+    "side": "home",
+    "player": "Mikel Oyarzabal",
+    "minute": "89"
+   }
+  ]
+ },
+ {
+  "num": 85,
+  "stage": "r32",
+  "group": null,
+  "date": "2026-07-03",
+  "time": "00:00",
+  "stadium": "bc-place",
+  "home": "SUI",
+  "away": "ALG",
+  "score": {
+   "ft": [
+    2,
+    0
+   ],
+   "ht": [
+    1,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Breel Embolo",
+    "minute": "10"
+   },
+   {
+    "side": "home",
+    "player": "Dan Ndoye",
+    "minute": "46"
+   }
+  ]
+ },
+ {
+  "num": 86,
+  "stage": "r32",
+  "group": null,
+  "date": "2026-07-03",
+  "time": "19:00",
+  "stadium": "hard-rock",
+  "home": "ARG",
+  "away": "CPV",
+  "score": {
+   "ft": [
+    1,
+    1
+   ],
+   "ht": [
+    1,
+    0
+   ],
+   "et": [
+    3,
+    2
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Lionel Messi",
+    "minute": "29"
+   },
+   {
+    "side": "away",
+    "player": "Deroy Duarte",
+    "minute": "59"
+   },
+   {
+    "side": "home",
+    "player": "Lisandro Martínez",
+    "minute": "92"
+   },
+   {
+    "side": "away",
+    "player": "Sidny Lopes Cabral",
+    "minute": "103"
+   },
+   {
+    "side": "home",
+    "player": "Diney Borges",
+    "minute": "111",
+    "og": true
+   }
+  ]
+ },
+ {
+  "num": 87,
+  "stage": "r32",
+  "group": null,
+  "date": "2026-07-03",
+  "time": "22:30",
+  "stadium": "arrowhead",
+  "home": "COL",
+  "away": "GHA",
+  "score": {
+   "ft": [
+    1,
+    0
+   ],
+   "ht": [
+    1,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Jhon Arias",
+    "minute": "14"
+   }
+  ]
+ },
+ {
+  "num": 88,
+  "stage": "r32",
+  "group": null,
+  "date": "2026-07-03",
+  "time": "15:00",
+  "stadium": "att",
+  "home": "AUS",
+  "away": "EGY",
+  "score": {
+   "ft": [
+    1,
+    1
+   ],
+   "ht": [
+    0,
+    1
+   ],
+   "et": [
+    1,
+    1
+   ],
+   "pen": [
+    2,
+    4
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Emam Ashour",
+    "minute": "13"
+   },
+   {
+    "side": "home",
+    "player": "Mohamed Hany",
+    "minute": "55",
+    "og": true
+   }
+  ]
+ },
+ {
+  "num": 89,
+  "stage": "r16",
+  "group": null,
+  "date": "2026-07-04",
+  "time": "18:00",
+  "stadium": "lincoln-financial",
+  "home": "PAR",
+  "away": "FRA",
+  "score": {
+   "ft": [
+    0,
+    1
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Kylian Mbappé",
+    "minute": "70",
+    "pen": true
+   }
+  ]
+ },
+ {
+  "num": 90,
+  "stage": "r16",
+  "group": null,
+  "date": "2026-07-04",
+  "time": "14:00",
+  "stadium": "nrg",
+  "home": "CAN",
+  "away": "MAR",
+  "score": {
+   "ft": [
+    0,
+    3
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Azzedine Ounahi",
+    "minute": "50"
+   },
+   {
+    "side": "away",
+    "player": "Azzedine Ounahi",
+    "minute": "82"
+   },
+   {
+    "side": "away",
+    "player": "Soufiane Rahimi",
+    "minute": "90+8"
+   }
+  ]
+ },
+ {
+  "num": 91,
+  "stage": "r16",
+  "group": null,
+  "date": "2026-07-05",
+  "time": "17:00",
+  "stadium": "metlife",
+  "home": "BRA",
+  "away": "NOR",
+  "score": {
+   "ft": [
+    1,
+    2
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Erling Haaland",
+    "minute": "79"
+   },
+   {
+    "side": "home",
+    "player": "Neymar",
+    "minute": "90+10",
+    "pen": true
+   },
+   {
+    "side": "away",
+    "player": "Erling Haaland",
+    "minute": "90"
+   }
+  ]
+ },
+ {
+  "num": 92,
+  "stage": "r16",
+  "group": null,
+  "date": "2026-07-05",
+  "time": "21:00",
+  "stadium": "azteca",
+  "home": "MEX",
+  "away": "ENG",
+  "score": {
+   "ft": [
+    2,
+    3
+   ],
+   "ht": [
+    1,
+    2
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Jude Bellingham",
+    "minute": "36"
+   },
+   {
+    "side": "away",
+    "player": "Jude Bellingham",
+    "minute": "38"
+   },
+   {
+    "side": "home",
+    "player": "Julián Quiñones",
+    "minute": "42"
+   },
+   {
+    "side": "away",
+    "player": "Harry Kane",
+    "minute": "60",
+    "pen": true
+   },
+   {
+    "side": "home",
+    "player": "Raúl Jiménez",
+    "minute": "69",
+    "pen": true
+   }
+  ]
+ },
+ {
+  "num": 93,
+  "stage": "r16",
+  "group": null,
+  "date": "2026-07-06",
+  "time": "16:00",
+  "stadium": "att",
+  "home": "POR",
+  "away": "ESP",
+  "score": {
+   "ft": [
+    0,
+    1
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Mikel Merino",
+    "minute": "90+1"
+   }
+  ]
+ },
+ {
+  "num": 94,
+  "stage": "r16",
+  "group": null,
+  "date": "2026-07-06",
+  "time": "21:00",
+  "stadium": "lumen",
+  "home": "USA",
+  "away": "BEL",
+  "score": {
+   "ft": [
+    1,
+    4
+   ],
+   "ht": [
+    1,
+    2
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Charles De Ketelaere",
+    "minute": "9"
+   },
+   {
+    "side": "home",
+    "player": "Malik Tillman",
+    "minute": "31"
+   },
+   {
+    "side": "away",
+    "player": "Charles De Ketelaere",
+    "minute": "33"
+   },
+   {
+    "side": "away",
+    "player": "Hans Vanaken",
+    "minute": "57"
+   },
+   {
+    "side": "away",
+    "player": "Romelu Lukaku",
+    "minute": "90+3"
+   }
+  ]
+ },
+ {
+  "num": 95,
+  "stage": "r16",
+  "group": null,
+  "date": "2026-07-07",
+  "time": "13:00",
+  "stadium": "mercedes-benz",
+  "home": "ARG",
+  "away": "EGY",
+  "score": {
+   "ft": [
+    3,
+    2
+   ],
+   "ht": [
+    0,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Yasser Ibrahim",
+    "minute": "15"
+   },
+   {
+    "side": "away",
+    "player": "Mostafa Zico",
+    "minute": "67"
+   },
+   {
+    "side": "home",
+    "player": "Cristian Romero",
+    "minute": "79"
+   },
+   {
+    "side": "home",
+    "player": "Lionel Messi",
+    "minute": "83"
+   },
+   {
+    "side": "home",
+    "player": "Enzo Fernández",
+    "minute": "90+2"
+   }
+  ]
+ },
+ {
+  "num": 96,
+  "stage": "r16",
+  "group": null,
+  "date": "2026-07-07",
+  "time": "17:00",
+  "stadium": "bc-place",
+  "home": "SUI",
+  "away": "COL",
+  "score": {
+   "ft": [
+    0,
+    0
+   ],
+   "ht": [
+    0,
+    0
+   ],
+   "et": [
+    0,
+    0
+   ],
+   "pen": [
+    4,
+    3
+   ]
+  },
+  "goals": []
+ },
+ {
+  "num": 97,
+  "stage": "qf",
+  "group": null,
+  "date": "2026-07-09",
+  "time": "17:00",
+  "stadium": "gillette",
+  "home": "FRA",
+  "away": "MAR",
+  "score": {
+   "ft": [
+    2,
+    0
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Kylian Mbappé",
+    "minute": "60"
+   },
+   {
+    "side": "home",
+    "player": "Ousmane Dembélé",
+    "minute": "66"
+   }
+  ]
+ },
+ {
+  "num": 98,
+  "stage": "qf",
+  "group": null,
+  "date": "2026-07-10",
+  "time": "16:00",
+  "stadium": "sofi",
+  "home": "ESP",
+  "away": "BEL",
+  "score": {
+   "ft": [
+    2,
+    1
+   ],
+   "ht": [
+    1,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Fabián Ruiz",
+    "minute": "30"
+   },
+   {
+    "side": "away",
+    "player": "Charles De Ketelaere",
+    "minute": "41"
+   },
+   {
+    "side": "home",
+    "player": "Mikel Merino",
+    "minute": "88"
+   }
+  ]
+ },
+ {
+  "num": 99,
+  "stage": "qf",
+  "group": null,
+  "date": "2026-07-11",
+  "time": "18:00",
+  "stadium": "hard-rock",
+  "home": "NOR",
+  "away": "ENG",
+  "score": {
+   "ft": [
+    1,
+    1
+   ],
+   "ht": [
+    1,
+    1
+   ],
+   "et": [
+    1,
+    2
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Andreas Schjelderup",
+    "minute": "36"
+   },
+   {
+    "side": "away",
+    "player": "Jude Bellingham",
+    "minute": "45+2"
+   },
+   {
+    "side": "away",
+    "player": "Jude Bellingham",
+    "minute": "93"
+   }
+  ]
+ },
+ {
+  "num": 100,
+  "stage": "qf",
+  "group": null,
+  "date": "2026-07-11",
+  "time": "22:00",
+  "stadium": "arrowhead",
+  "home": "ARG",
+  "away": "SUI",
+  "score": {
+   "ft": [
+    1,
+    1
+   ],
+   "ht": [
+    1,
+    0
+   ],
+   "et": [
+    3,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Alexis Mac Allister",
+    "minute": "10"
+   },
+   {
+    "side": "away",
+    "player": "Dan Ndoye",
+    "minute": "67"
+   },
+   {
+    "side": "home",
+    "player": "Julián Álvarez",
+    "minute": "112"
+   },
+   {
+    "side": "home",
+    "player": "Lautaro Martínez",
+    "minute": "120+1"
+   }
+  ]
+ },
+ {
+  "num": 101,
+  "stage": "sf",
+  "group": null,
+  "date": "2026-07-14",
+  "time": "16:00",
+  "stadium": "att",
+  "home": "FRA",
+  "away": "ESP",
+  "score": {
+   "ft": [
+    0,
+    2
+   ],
+   "ht": [
+    0,
+    1
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Mikel Oyarzabal",
+    "minute": "22",
+    "pen": true
+   },
+   {
+    "side": "away",
+    "player": "Pedro Porro",
+    "minute": "58"
+   }
+  ]
+ },
+ {
+  "num": 102,
+  "stage": "sf",
+  "group": null,
+  "date": "2026-07-15",
+  "time": "16:00",
+  "stadium": "mercedes-benz",
+  "home": "ENG",
+  "away": "ARG",
+  "score": {
+   "ft": [
+    1,
+    2
+   ],
+   "ht": [
+    0,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Anthony Gordon",
+    "minute": "55"
+   },
+   {
+    "side": "away",
+    "player": "Enzo Fernández",
+    "minute": "86"
+   },
+   {
+    "side": "away",
+    "player": "Lautaro Martínez",
+    "minute": "92"
+   }
+  ]
+ },
+ {
+  "num": 103,
+  "stage": "third",
+  "group": null,
+  "date": "2026-07-18",
+  "time": "18:00",
+  "stadium": "hard-rock",
+  "home": "FRA",
+  "away": "ENG",
+  "score": {
+   "ft": [
+    4,
+    6
+   ],
+   "ht": [
+    0,
+    4
+   ]
+  },
+  "goals": [
+   {
+    "side": "away",
+    "player": "Declan Rice",
+    "minute": "3"
+   },
+   {
+    "side": "away",
+    "player": "Ezri Konsa",
+    "minute": "18"
+   },
+   {
+    "side": "away",
+    "player": "Bukayo Saka",
+    "minute": "37"
+   },
+   {
+    "side": "away",
+    "player": "Bukayo Saka",
+    "minute": "45+1"
+   },
+   {
+    "side": "home",
+    "player": "Kylian Mbappé",
+    "minute": "48"
+   },
+   {
+    "side": "home",
+    "player": "Bradley Barcola",
+    "minute": "54"
+   },
+   {
+    "side": "home",
+    "player": "Kylian Mbappé",
+    "minute": "66"
+   },
+   {
+    "side": "away",
+    "player": "Bukayo Saka",
+    "minute": "87",
+    "pen": true
+   },
+   {
+    "side": "home",
+    "player": "Ousmane Dembélé",
+    "minute": "90+6"
+   },
+   {
+    "side": "away",
+    "player": "Jude Bellingham",
+    "minute": "90+8"
+   }
+  ]
+ },
+ {
+  "num": 104,
+  "stage": "final",
+  "group": null,
+  "date": "2026-07-19",
+  "time": "16:00",
+  "stadium": "metlife",
+  "home": "ESP",
+  "away": "ARG",
+  "score": {
+   "ft": [
+    0,
+    0
+   ],
+   "ht": [
+    0,
+    0
+   ],
+   "et": [
+    1,
+    0
+   ]
+  },
+  "goals": [
+   {
+    "side": "home",
+    "player": "Ferran Torres",
+    "minute": "106"
+   }
+  ]
+ }
+]

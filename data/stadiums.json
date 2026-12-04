@@ -1,0 +1,18 @@
+{
+  "azteca": { "name": "Estadio Azteca", "city": "Cidade do México", "country": "México", "location": "Cidade do México / CDMX / México", "capacity": "83.000", "img": "azteca.webp", "ground": "Mexico City" },
+  "bbva": { "name": "Estadio BBVA", "city": "Monterrey", "country": "México", "location": "Guadalupe / Nuevo León / México", "capacity": "53.500", "img": "bbva.webp", "ground": "Monterrey (Guadalupe)" },
+  "akron": { "name": "Estadio Akron", "city": "Guadalajara", "country": "México", "location": "Zapopan / Jalisco / México", "capacity": "48.000", "img": "akron.webp", "ground": "Guadalajara (Zapopan)" },
+  "bc-place": { "name": "BC Place", "city": "Vancouver", "country": "Canadá", "location": "Vancouver / British Columbia / Canadá", "capacity": "54.000", "img": "bc-place.webp", "ground": "Vancouver" },
+  "bmo-field": { "name": "BMO Field", "city": "Toronto", "country": "Canadá", "location": "Toronto / Ontario / Canadá", "capacity": "45.000", "img": "bmo-field.webp", "ground": "Toronto" },
+  "metlife": { "name": "MetLife Stadium", "city": "Nova York/Nova Jersey", "country": "EUA", "location": "East Rutherford / New Jersey / Estados Unidos", "capacity": "82.500", "img": "metlife.webp", "ground": "New York/New Jersey (East Rutherford)" },
+  "att": { "name": "AT&T Stadium", "city": "Dallas", "country": "EUA", "location": "Arlington / Texas / Estados Unidos", "capacity": "94.000", "img": "att.webp", "ground": "Dallas (Arlington)" },
+  "arrowhead": { "name": "Arrowhead Stadium", "city": "Kansas City", "country": "EUA", "location": "Kansas City / Missouri / Estados Unidos", "capacity": "73.000", "img": "arrowhead.webp", "ground": "Kansas City" },
+  "nrg": { "name": "NRG Stadium", "city": "Houston", "country": "EUA", "location": "Houston / Texas / Estados Unidos", "capacity": "72.000", "img": "nrg.webp", "ground": "Houston" },
+  "mercedes-benz": { "name": "Mercedes-Benz Stadium", "city": "Atlanta", "country": "EUA", "location": "Atlanta / Georgia / Estados Unidos", "capacity": "75.000", "img": "mercedes-benz.webp", "ground": "Atlanta" },
+  "levis": { "name": "Levi's Stadium", "city": "São Francisco", "country": "EUA", "location": "Santa Clara / Califórnia / Estados Unidos", "capacity": "71.000", "img": "levis.webp", "ground": "San Francisco Bay Area (Santa Clara)" },
+  "sofi": { "name": "SoFi Stadium", "city": "Los Angeles", "country": "EUA", "location": "Inglewood / Califórnia / Estados Unidos", "capacity": "70.000", "img": "sofi.webp", "ground": "Los Angeles (Inglewood)" },
+  "lincoln-financial": { "name": "Lincoln Financial Field", "city": "Filadélfia", "country": "EUA", "location": "Filadélfia / Pensilvânia / Estados Unidos", "capacity": "69.000", "img": "lincoln-financial.webp", "ground": "Philadelphia" },
+  "lumen": { "name": "Lumen Field", "city": "Seattle", "country": "EUA", "location": "Seattle / Washington / Estados Unidos", "capacity": "69.000", "img": "lumen.webp", "ground": "Seattle" },
+  "gillette": { "name": "Gillette Stadium", "city": "Boston", "country": "EUA", "location": "Foxborough / Massachusetts / Estados Unidos", "capacity": "65.000", "img": "gillette.webp", "ground": "Boston (Foxborough)" },
+  "hard-rock": { "name": "Hard Rock Stadium", "city": "Miami", "country": "EUA", "location": "Miami Gardens / Flórida / Estados Unidos", "capacity": "65.000", "img": "hard-rock.webp", "ground": "Miami (Miami Gardens)" }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Copa do Mundo 2026 – Guia Completo",
+  "short_name": "Copa 2026",
+  "description": "Todos os 104 jogos, placares, grupos, chaveamento, artilharia e prêmios da Copa do Mundo FIFA 2026. Funciona offline.",
+  "lang": "pt-BR",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#071B34",
+  "theme_color": "#071B34",
+  "categories": ["sports"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Classificação", "url": "/#grupos" },
+    { "name": "Mata-mata", "url": "/#mata-mata" },
+    { "name": "Estatísticas", "url": "/#estatisticas" }
+  ]
+}

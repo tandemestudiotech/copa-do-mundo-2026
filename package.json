@@ -1,0 +1,13 @@
+{
+  "name": "copa-do-mundo-2026",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Guia completo da Copa do Mundo FIFA 2026 — PWA estático (HTML/CSS/JS puro).",
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes serve@14.2.4 . -l 3000",
+    "import-data": "node scripts/import-openfootball.mjs",
+    "test": "node --test scripts/check-data.test.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

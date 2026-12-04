@@ -1,0 +1,386 @@
+{
+ "KOR": {
+  "name": "Coreia do Sul",
+  "en": "South Korea",
+  "flag": "🇰🇷",
+  "group": "A",
+  "instagram": "https://www.instagram.com/thekfa/",
+  "logo": "https://assets.football-logos.cc/logos/south-korea/512x512/south-korea-national-team.e9b844d9.png"
+ },
+ "MEX": {
+  "name": "México",
+  "en": "Mexico",
+  "flag": "🇲🇽",
+  "group": "A",
+  "instagram": "https://www.instagram.com/miseleccionmx/",
+  "logo": "https://assets.football-logos.cc/logos/mexico/512x512/mexico-national-team.3a360b20.png"
+ },
+ "CZE": {
+  "name": "Tchéquia",
+  "en": "Czech Republic",
+  "flag": "🇨🇿",
+  "group": "A",
+  "instagram": "https://www.instagram.com/ceskarepre_cz/",
+  "logo": "https://assets.football-logos.cc/logos/czech-republic/512x512/czech-republic-national-team.17b57caa.png"
+ },
+ "RSA": {
+  "name": "África do Sul",
+  "en": "South Africa",
+  "flag": "🇿🇦",
+  "group": "A",
+  "instagram": "https://www.instagram.com/safa.net/",
+  "logo": "https://assets.football-logos.cc/logos/south-africa/512x512/south-africa-national-team.48ee4470.png"
+ },
+ "BIH": {
+  "name": "Bósnia e Herzegovina",
+  "en": "Bosnia & Herzegovina",
+  "flag": "🇧🇦",
+  "group": "B",
+  "instagram": "https://www.instagram.com/nsbih_official/",
+  "logo": "https://assets.football-logos.cc/logos/bosnia-and-herzegovina/512x512/bosnia-and-herzegovina-national-team.409e347c.png"
+ },
+ "CAN": {
+  "name": "Canadá",
+  "en": "Canada",
+  "flag": "🇨🇦",
+  "group": "B",
+  "instagram": "https://www.instagram.com/canadasoccer/",
+  "logo": "https://assets.football-logos.cc/logos/canada/512x512/canada-national-team.1ecbb8ed.png"
+ },
+ "QAT": {
+  "name": "Catar",
+  "en": "Qatar",
+  "flag": "🇶🇦",
+  "group": "B",
+  "instagram": "https://www.instagram.com/qfa/",
+  "logo": "https://assets.football-logos.cc/logos/qatar/512x512/qatar-national-team.990ed921.png"
+ },
+ "SUI": {
+  "name": "Suíça",
+  "en": "Switzerland",
+  "flag": "🇨🇭",
+  "group": "B",
+  "instagram": "https://www.instagram.com/swissnatimen/",
+  "logo": "https://assets.football-logos.cc/logos/switzerland/512x512/switzerland-national-team.3f12a8c9.png"
+ },
+ "BRA": {
+  "name": "Brasil",
+  "en": "Brazil",
+  "flag": "🇧🇷",
+  "group": "C",
+  "instagram": "https://www.instagram.com/cbf_futebol/",
+  "logo": "https://assets.football-logos.cc/logos/brazil/512x512/brazil-national-team.004213f2.png"
+ },
+ "SCO": {
+  "name": "Escócia",
+  "en": "Scotland",
+  "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+  "group": "C",
+  "instagram": "https://www.instagram.com/scotlandnationalteam/",
+  "logo": "https://assets.football-logos.cc/logos/scotland/512x512/scotland-national-team.6fd08824.png"
+ },
+ "HAI": {
+  "name": "Haiti",
+  "en": "Haiti",
+  "flag": "🇭🇹",
+  "group": "C",
+  "instagram": "https://www.instagram.com/federationhaitiennefootball/",
+  "logo": "https://assets.football-logos.cc/logos/haiti/512x512/haiti-national-team.ea93ea7e.png"
+ },
+ "MAR": {
+  "name": "Marrocos",
+  "en": "Morocco",
+  "flag": "🇲🇦",
+  "group": "C",
+  "instagram": "https://www.instagram.com/equipedumaroc/",
+  "logo": "https://assets.football-logos.cc/logos/morocco/512x512/morocco-national-team.b1090da0.png"
+ },
+ "AUS": {
+  "name": "Austrália",
+  "en": "Australia",
+  "flag": "🇦🇺",
+  "group": "D",
+  "instagram": "https://www.instagram.com/socceroos/",
+  "logo": "https://assets.football-logos.cc/logos/australia/512x512/australia-national-team.529324b3.png"
+ },
+ "USA": {
+  "name": "EUA",
+  "en": "USA",
+  "flag": "🇺🇸",
+  "group": "D",
+  "instagram": "https://www.instagram.com/usmnt/",
+  "logo": "https://assets.football-logos.cc/logos/usa/512x512/usa-national-team.6a84d485.png"
+ },
+ "PAR": {
+  "name": "Paraguai",
+  "en": "Paraguay",
+  "flag": "🇵🇾",
+  "group": "D",
+  "instagram": "https://www.instagram.com/albirroja/",
+  "logo": "https://assets.football-logos.cc/logos/paraguay/512x512/paraguay-national-team.c9681fdb.png"
+ },
+ "TUR": {
+  "name": "Turquia",
+  "en": "Turkey",
+  "flag": "🇹🇷",
+  "group": "D",
+  "instagram": "https://www.instagram.com/millitakimlar/",
+  "logo": "https://assets.football-logos.cc/logos/turkey/512x512/turkey-national-team.4d49e062.png"
+ },
+ "GER": {
+  "name": "Alemanha",
+  "en": "Germany",
+  "flag": "🇩🇪",
+  "group": "E",
+  "instagram": "https://www.instagram.com/dfb_team/",
+  "logo": "https://assets.football-logos.cc/logos/germany/512x512/germany-national-team.d354ad14.png"
+ },
+ "CIV": {
+  "name": "Costa do Marfim",
+  "en": "Ivory Coast",
+  "flag": "🇨🇮",
+  "group": "E",
+  "instagram": "https://www.instagram.com/cotedivoirefootball/",
+  "logo": "https://assets.football-logos.cc/logos/cote-d-ivoire/512x512/cote-d-ivoire-national-team.e60d5271.png"
+ },
+ "CUW": {
+  "name": "Curaçao",
+  "en": "Curaçao",
+  "flag": "🇨🇼",
+  "group": "E",
+  "instagram": "https://www.instagram.com/ffkorsou/",
+  "logo": "https://assets.football-logos.cc/logos/curacao/512x512/curacao-national-team.9ef90a2e.png"
+ },
+ "ECU": {
+  "name": "Equador",
+  "en": "Ecuador",
+  "flag": "🇪🇨",
+  "group": "E",
+  "instagram": "https://www.instagram.com/latriecu/",
+  "logo": "https://assets.football-logos.cc/logos/ecuador/512x512/ecuador-national-team.fe2a3844.png"
+ },
+ "NED": {
+  "name": "Holanda",
+  "en": "Netherlands",
+  "flag": "🇳🇱",
+  "group": "F",
+  "instagram": "https://www.instagram.com/onsoranje/",
+  "logo": "https://assets.football-logos.cc/logos/netherlands/512x512/dutch-national-team.cb15dcd9.png"
+ },
+ "JPN": {
+  "name": "Japão",
+  "en": "Japan",
+  "flag": "🇯🇵",
+  "group": "F",
+  "instagram": "https://www.instagram.com/jfa_nadeshiko/",
+  "logo": "https://assets.football-logos.cc/logos/japan/512x512/japan-national-team.2aebfdef.png"
+ },
+ "SWE": {
+  "name": "Suécia",
+  "en": "Sweden",
+  "flag": "🇸🇪",
+  "group": "F",
+  "instagram": "https://www.instagram.com/svenskfotboll/",
+  "logo": "https://assets.football-logos.cc/logos/sweden/512x512/sweden-national-team.82363952.png"
+ },
+ "TUN": {
+  "name": "Tunísia",
+  "en": "Tunisia",
+  "flag": "🇹🇳",
+  "group": "F",
+  "instagram": "https://www.instagram.com/fft_officielle/",
+  "logo": "https://assets.football-logos.cc/logos/tunisia/512x512/tunisia-national-team.add7228e.png"
+ },
+ "BEL": {
+  "name": "Bélgica",
+  "en": "Belgium",
+  "flag": "🇧🇪",
+  "group": "G",
+  "instagram": "https://www.instagram.com/belgianreddevils/",
+  "logo": "https://assets.football-logos.cc/logos/belgium/512x512/belgium-national-team.7eb3e80b.png"
+ },
+ "EGY": {
+  "name": "Egito",
+  "en": "Egypt",
+  "flag": "🇪🇬",
+  "group": "G",
+  "instagram": "https://www.instagram.com/efa.egypt/",
+  "logo": "https://assets.football-logos.cc/logos/egypt/512x512/egypt-national-team.2ac3f46a.png"
+ },
+ "IRN": {
+  "name": "Irã",
+  "en": "Iran",
+  "flag": "🇮🇷",
+  "group": "G",
+  "instagram": "https://www.instagram.com/ffiri_official/",
+  "logo": "https://assets.football-logos.cc/logos/iran/512x512/iran-national-team.fc7f0f0e.png"
+ },
+ "NZL": {
+  "name": "Nova Zelândia",
+  "en": "New Zealand",
+  "flag": "🇳🇿",
+  "group": "G",
+  "instagram": "https://www.instagram.com/nz_football/",
+  "logo": "https://assets.football-logos.cc/logos/new-zealand/512x512/new-zealand-national-team.b85989ee.png"
+ },
+ "KSA": {
+  "name": "Arábia Saudita",
+  "en": "Saudi Arabia",
+  "flag": "🇸🇦",
+  "group": "H",
+  "instagram": "https://www.instagram.com/saudi_nt/",
+  "logo": "https://assets.football-logos.cc/logos/saudi-arabia/512x512/saudi-arabia-national-team.8792787c.png"
+ },
+ "CPV": {
+  "name": "Cabo Verde",
+  "en": "Cape Verde",
+  "flag": "🇨🇻",
+  "group": "H",
+  "instagram": "https://www.instagram.com/fcfcomunica/",
+  "logo": "https://assets.football-logos.cc/logos/cabo-verde/512x512/cabo-verde-national-team.6f0bf21a.png"
+ },
+ "ESP": {
+  "name": "Espanha",
+  "en": "Spain",
+  "flag": "🇪🇸",
+  "group": "H",
+  "instagram": "https://www.instagram.com/sefutbol/",
+  "logo": "https://assets.football-logos.cc/logos/spain/512x512/spain-national-team.cfaf3e51.png"
+ },
+ "URU": {
+  "name": "Uruguai",
+  "en": "Uruguay",
+  "flag": "🇺🇾",
+  "group": "H",
+  "instagram": "https://www.instagram.com/aufoficial/",
+  "logo": "https://assets.football-logos.cc/logos/uruguay/512x512/uruguay-national-team.9ba8eb09.png"
+ },
+ "FRA": {
+  "name": "França",
+  "en": "France",
+  "flag": "🇫🇷",
+  "group": "I",
+  "instagram": "https://www.instagram.com/equipedefrance/",
+  "logo": "https://assets.football-logos.cc/logos/france/512x512/france-national-team.ba2667a5.png"
+ },
+ "IRQ": {
+  "name": "Iraque",
+  "en": "Iraq",
+  "flag": "🇮🇶",
+  "group": "I",
+  "instagram": "https://www.instagram.com/iraqi.fa/",
+  "logo": "https://assets.football-logos.cc/logos/iraq/512x512/iraq-national-team.c6540c39.png"
+ },
+ "NOR": {
+  "name": "Noruega",
+  "en": "Norway",
+  "flag": "🇳🇴",
+  "group": "I",
+  "instagram": "https://www.instagram.com/nff_landslag/",
+  "logo": "https://assets.football-logos.cc/logos/norway/512x512/norway-national-team.45b68be8.png"
+ },
+ "SEN": {
+  "name": "Senegal",
+  "en": "Senegal",
+  "flag": "🇸🇳",
+  "group": "I",
+  "instagram": "https://www.instagram.com/fsfofficielle/",
+  "logo": "https://assets.football-logos.cc/logos/senegal/512x512/senegal-national-team.47d196a4.png"
+ },
+ "ARG": {
+  "name": "Argentina",
+  "en": "Argentina",
+  "flag": "🇦🇷",
+  "group": "J",
+  "instagram": "https://www.instagram.com/afaseleccion/",
+  "logo": "https://assets.football-logos.cc/logos/argentina/512x512/argentina-national-team.16ef6a1d.png"
+ },
+ "ALG": {
+  "name": "Argélia",
+  "en": "Algeria",
+  "flag": "🇩🇿",
+  "group": "J",
+  "instagram": "https://www.instagram.com/fafalgeria/",
+  "logo": "https://assets.football-logos.cc/logos/algeria/512x512/algeria-national-team.d40ad9dc.png"
+ },
+ "JOR": {
+  "name": "Jordânia",
+  "en": "Jordan",
+  "flag": "🇯🇴",
+  "group": "J",
+  "instagram": "https://www.instagram.com/jordanfa/",
+  "logo": "https://assets.football-logos.cc/logos/jordan/512x512/jordan-national-team.5bd8d6e4.png"
+ },
+ "AUT": {
+  "name": "Áustria",
+  "en": "Austria",
+  "flag": "🇦🇹",
+  "group": "J",
+  "instagram": "https://www.instagram.com/oefb_1904/",
+  "logo": "https://assets.football-logos.cc/logos/austria/512x512/austria-national-team.71de8ce5.png"
+ },
+ "COL": {
+  "name": "Colômbia",
+  "en": "Colombia",
+  "flag": "🇨🇴",
+  "group": "K",
+  "instagram": "https://www.instagram.com/fcfseleccioncol/",
+  "logo": "https://assets.football-logos.cc/logos/colombia/512x512/colombia-national-team.c4320571.png"
+ },
+ "POR": {
+  "name": "Portugal",
+  "en": "Portugal",
+  "flag": "🇵🇹",
+  "group": "K",
+  "instagram": "https://www.instagram.com/portugal/",
+  "logo": "https://assets.football-logos.cc/logos/portugal/512x512/portuguese-football-federation.1a0b6707.png"
+ },
+ "COD": {
+  "name": "RD do Congo",
+  "en": "DR Congo",
+  "flag": "🇨🇩",
+  "group": "K",
+  "instagram": "https://www.instagram.com/fecofa_rdc/",
+  "logo": "https://assets.football-logos.cc/logos/congo-dr/512x512/congo-dr-national-team.9b91ac6a.png"
+ },
+ "UZB": {
+  "name": "Uzbequistão",
+  "en": "Uzbekistan",
+  "flag": "🇺🇿",
+  "group": "K",
+  "instagram": "https://www.instagram.com/uzbekistanfa/",
+  "logo": "https://assets.football-logos.cc/logos/uzbekistan/512x512/uzbekistan-national-team.08cee166.png"
+ },
+ "CRO": {
+  "name": "Croácia",
+  "en": "Croatia",
+  "flag": "🇭🇷",
+  "group": "L",
+  "instagram": "https://www.instagram.com/hns_cff/",
+  "logo": "https://assets.football-logos.cc/logos/croatia/512x512/croatia-national-team.7268cb93.png"
+ },
+ "GHA": {
+  "name": "Gana",
+  "en": "Ghana",
+  "flag": "🇬🇭",
+  "group": "L",
+  "instagram": "https://www.instagram.com/ghanafaofficial/",
+  "logo": "https://assets.football-logos.cc/logos/ghana/512x512/ghana-national-team.f153667a.png"
+ },
+ "ENG": {
+  "name": "Inglaterra",
+  "en": "England",
+  "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+  "group": "L",
+  "instagram": "https://www.instagram.com/england/",
+  "logo": "https://assets.football-logos.cc/logos/england/512x512/england-national-team.a9a443d5.png"
+ },
+ "PAN": {
+  "name": "Panamá",
+  "en": "Panama",
+  "flag": "🇵🇦",
+  "group": "L",
+  "instagram": "https://www.instagram.com/fepafut/",
+  "logo": "https://assets.football-logos.cc/logos/panama/512x512/panama-national-team.15c443dd.png"
+ }
+}

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#071B34">
+<meta name="color-scheme" content="dark">
+<title>Copa do Mundo 2026 – Guia Completo</title>
+<meta name="description" content="Guia completo da Copa do Mundo FIFA 2026: todos os 104 jogos e placares, classificação dos 12 grupos, chaveamento do mata-mata, artilharia e prêmios. Funciona offline.">
+
+<!-- PWA -->
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Copa 2026">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;1,500&family=Barlow:wght@400;500;600&family=Orbitron:wght@500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/guide.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+
+<div class="ambient" aria-hidden="true">
+  <div class="ambient__glow ambient__glow--l"></div>
+  <div class="ambient__glow ambient__glow--r"></div>
+  <div class="ambient__field"></div>
+  <div class="ambient__hex"></div>
+  <div class="ambient__vignette"></div>
+  <div class="ambient__noise"></div>
+</div>
+
+<div class="shell">
+
+<header class="hero">
+  <svg class="hero-deco" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+    <circle cx="100" cy="100" r="88" fill="none" stroke="currentColor" stroke-width="1" opacity="0.9"/>
+    <circle cx="100" cy="100" r="72" fill="none" stroke="currentColor" stroke-width="0.6" opacity="0.45"/>
+    <path d="M100 32 L108 54 L132 54 L114 70 L122 96 L100 80 L78 96 L86 70 L68 54 L92 54 Z" fill="currentColor" opacity="0.3"/>
+  </svg>
+  <div class="hero-inner">
+    <div class="hero-flags" aria-hidden="true">🇲🇽 🇺🇸 🇨🇦</div>
+    <h1><span class="hero-title">FIFA <br>World Cup</span><span class="hero-year">2026</span></h1>
+    <p class="hero-sub">Guia completo</p>
+    <p class="hero-champ"><a href="#mata-mata">🏆 Campeã: 🇪🇸 Espanha</a></p>
+  </div>
+</header>
+
+<div class="wc-content-column">
+<nav class="nav-stack" aria-label="Seções do guia">
+  <div class="nav-bar-actions nav-tabs" id="tabBar" role="tablist">
+    <button type="button" class="groups-entry__btn" role="tab" id="tab-jogos" data-tab="jogos" aria-controls="view-jogos" aria-selected="true">Jogos</button>
+    <button type="button" class="groups-entry__btn" role="tab" id="tab-grupos" data-tab="grupos" aria-controls="view-grupos" aria-selected="false" tabindex="-1">Grupos</button>
+    <button type="button" class="groups-entry__btn" role="tab" id="tab-mata-mata" data-tab="mata-mata" aria-controls="view-mata" aria-selected="false" tabindex="-1">Mata-mata</button>
+    <button type="button" class="groups-entry__btn" role="tab" id="tab-estatisticas" data-tab="estatisticas" aria-controls="view-estatisticas" aria-selected="false" tabindex="-1">Estatísticas</button>
+  </div>
+</nav>
+
+<section class="view" id="view-jogos" role="tabpanel" aria-labelledby="tab-jogos">
+  <div class="filters" id="matchFilters"></div>
+  <div class="filters__extra"><button type="button" class="link-btn" id="openNationsMenu" aria-haspopup="dialog">🌎 Todas as seleções</button></div>
+  <main id="main"><p class="empty-state">Carregando jogos…</p></main>
+</section>
+<section class="view" id="view-grupos" role="tabpanel" aria-labelledby="tab-grupos" hidden></section>
+<section class="view" id="view-mata" role="tabpanel" aria-labelledby="tab-mata-mata" hidden></section>
+<section class="view" id="view-estatisticas" role="tabpanel" aria-labelledby="tab-estatisticas" hidden></section>
+
+<div class="wc-block-divider wc-block-divider--trophy" aria-hidden="true"></div>
+
+<div class="legend-wrap">
+  <div class="legend">
+    <h3>Grupos</h3>
+    <div class="legend-grid" id="legendGrid"></div>
+  </div>
+</div>
+<span class="footer-title footer-1">FIFA World Cup 2026</span>
+<footer>
+  <div class="footer-nations" id="footerNations" aria-label="Emblemas das seleções (Copa do Mundo 2026)"></div>
+</footer>
+</div><!-- .wc-content-column -->
+
+</div><!-- .shell -->
+
+<div class="groups-menu" id="daysMenu" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="daysMenuTitle">
+  <div class="groups-menu__backdrop" aria-hidden="true"></div>
+  <div class="groups-menu__sheet">
+    <div class="groups-menu__head">
+      <h2 id="daysMenuTitle">Datas</h2>
+      <button type="button" class="groups-menu__close" aria-label="Fechar calendário">×</button>
+    </div>
+    <div class="groups-menu__days-scroll" id="daysMenuList"></div>
+  </div>
+</div>
+
+<div class="groups-menu nations-menu" id="nationsMenu" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="nationsMenuTitle">
+  <div class="groups-menu__backdrop" aria-hidden="true"></div>
+  <div class="groups-menu__sheet">
+    <div class="groups-menu__head">
+      <h2 id="nationsMenuTitle">Seleções</h2>
+      <button type="button" class="groups-menu__close" aria-label="Fechar lista de seleções">×</button>
+    </div>
+    <div class="nations-menu__list" id="nationsMenuList"></div>
+  </div>
+</div>
+
+<div class="groups-menu team-phase-modal" id="teamPhaseModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="teamPhaseTitle">
+  <div class="groups-menu__backdrop" aria-hidden="true"></div>
+  <div class="groups-menu__sheet team-phase-modal__sheet">
+    <div class="groups-menu__head">
+      <h2 id="teamPhaseTitle">Seleção</h2>
+      <button type="button" class="groups-menu__close" aria-label="Fechar campanha da seleção">×</button>
+    </div>
+    <div class="team-phase-modal__body" id="teamPhaseBody"></div>
+  </div>
+</div>
+
+<div class="groups-menu team-phase-modal match-modal" id="matchModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="matchModalTitle">
+  <div class="groups-menu__backdrop" aria-hidden="true"></div>
+  <div class="groups-menu__sheet team-phase-modal__sheet">
+    <div class="groups-menu__head">
+      <h2 id="matchModalTitle">Jogo</h2>
+      <button type="button" class="groups-menu__close" aria-label="Fechar detalhes do jogo">×</button>
+    </div>
+    <div class="team-phase-modal__body" id="matchModalBody"></div>
+  </div>
+</div>
+
+<div class="groups-menu team-phase-modal stadium-modal" id="stadiumModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="stadiumModalTitle">
+  <div class="groups-menu__backdrop" aria-hidden="true"></div>
+  <div class="groups-menu__sheet team-phase-modal__sheet">
+    <div class="groups-menu__head">
+      <h2 id="stadiumModalTitle">Estádio</h2>
+      <button type="button" class="groups-menu__close" aria-label="Fechar ficha do estádio">×</button>
+    </div>
+    <div class="stadium-modal__body" id="stadiumModalBody"></div>
+  </div>
+</div>
+
+<div class="groups-menu legend-group-sheet" id="legendGroupModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="legendGroupModalTitle">
+  <div class="groups-menu__backdrop" aria-hidden="true"></div>
+  <div class="groups-menu__sheet">
+    <div class="groups-menu__head">
+      <h2 id="legendGroupModalTitle">Grupo <span id="legendGroupModalLetter"></span></h2>
+      <button type="button" class="groups-menu__close" aria-label="Fechar detalhe do grupo">×</button>
+    </div>
+    <div class="groups-menu__days-scroll legend-group-sheet__body" id="legendGroupModalBody"></div>
+  </div>
+</div>
+
+<noscript><p style="padding:1rem;text-align:center">Ative o JavaScript para ver o guia da Copa 2026.</p></noscript>
+</body>
+</html>
